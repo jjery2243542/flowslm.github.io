@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TGSLM-Large · Speech continuation</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f6f1;color:#182d32;font:17px/1.55 system-ui,sans-serif}
+main,header,footer{width:min(1020px,92%);margin:auto}
+header{padding:52px 0 24px}
+small,h3{font:700 .82rem/1.5 system-ui;letter-spacing:.1em;text-transform:uppercase;color:#17655c}
+h1,h2,blockquote{font-family:Georgia,serif;font-weight:400;line-height:1.12;margin:.25em 0}
+h1{font-size:clamp(2.6rem,7vw,5rem);letter-spacing:-.045em}
+h2{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.03em}
+p{max-width:74ch;margin:12px 0 22px}
+strong{font-weight:500;color:#08685c;background:#e2f4eb}
+nav{display:flex;gap:10px;flex-wrap:wrap}
+a{color:#11584f}
+nav a{border:1px solid #89aaa1;border-radius:30px;text-decoration:none;padding:7px 16px;font-size:.94rem}
+nav a:hover,nav a:focus{background:#123f3f;color:white}
+section,footer{border-top:1px solid #c7d4ce;padding:32px 0}
+article{padding:22px 26px;background:white;border-radius:16px;margin-bottom:16px;border:1px solid #dfe4de}
+h3{margin:0 0 10px}
+blockquote{font-size:clamp(1.25rem,3vw,1.65rem);line-height:1.42;max-width:65ch}
+div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+label{font-size:.88rem;font-weight:600}
+span{color:#51666a;font-weight:400;margin-left:.4em}
+audio{width:100%;height:40px;display:block;margin-top:6px}
+footer{font-size:.95rem}
+@media(max-width:870px){div{grid-template-columns:1fr;gap:10px}article{padding:18px}header{padding-top:28px}}
+</style>
+<header>
+<small>TGSLM-Large &nbsp; / &nbsp; Final annealed model</small>
+<h1>Speech continuation</h1>
+<p>Listen to a spoken prompt and hear how the model continues it. Play the full clip first, then compare the prompt with the <strong>generated continuation</strong> on its own.</p>
+<nav aria-label="Collections"><a href="#emotion">Gemini-Emo</a><a href="#emilia">Emilia</a><a href="#known">Known-1000</a><a href="#notes">Model notes</a></nav>
+</header>
+<main>
+<section id="emotion"><small>01 / Gemini-Emo</small><h2>Emotion in the continuation</h2><p>Compare the same words spoken in different tones. The model hears the emotion in the voice. Each selected continuation independently received the matching top label from emotion2vec across nine classes.</p>
+<article><h3>The park · Happy</h3><blockquote>Thinking back to that quiet afternoon in the park <strong>before filming started, I had this feeling of something special all around me and in my mind.</strong></blockquote><div><label>Full clip <span>9.4s</span><audio controls preload="none" aria-label="The park · Happy Full clip" src="audio/gemini-344-happy-4-full.wav"></audio></label><label>Prompt <span>3.0s</span><audio controls preload="none" aria-label="The park · Happy Prompt" src="audio/gemini-344-happy-4-prompt.wav"></audio></label><label>Continuation <span>6.4s</span><audio controls preload="none" aria-label="The park · Happy Continuation" src="audio/gemini-344-happy-4-continuation.wav"></audio></label></div></article>
+<article><h3>The park · Sad</h3><blockquote>Thinking back to that quiet afternoon in the park <strong>when the sun was still and the wind had died down.</strong></blockquote><div><label>Full clip <span>11.8s</span><audio controls preload="none" aria-label="The park · Sad Full clip" src="audio/gemini-344-sad-4-full.wav"></audio></label><label>Prompt <span>5.4s</span><audio controls preload="none" aria-label="The park · Sad Prompt" src="audio/gemini-344-sad-4-prompt.wav"></audio></label><label>Continuation <span>6.5s</span><audio controls preload="none" aria-label="The park · Sad Continuation" src="audio/gemini-344-sad-4-continuation.wav"></audio></label></div></article>
+<article><h3>The radio · Sad</h3><blockquote>I tried to adjust the volume on the small radio <strong>so that it would still sound decent. But I couldn’t do it.</strong></blockquote><div><label>Full clip <span>11.0s</span><audio controls preload="none" aria-label="The radio · Sad Full clip" src="audio/gemini-79-sad-1-full.wav"></audio></label><label>Prompt <span>4.6s</span><audio controls preload="none" aria-label="The radio · Sad Prompt" src="audio/gemini-79-sad-1-prompt.wav"></audio></label><label>Continuation <span>6.5s</span><audio controls preload="none" aria-label="The radio · Sad Continuation" src="audio/gemini-79-sad-1-continuation.wav"></audio></label></div></article>
+<article><h3>The radio · Angry</h3><blockquote>I tried to adjust the volume on the small radio <strong>and the YouTube app would not turn off.</strong></blockquote><div><label>Full clip <span>7.3s</span><audio controls preload="none" aria-label="The radio · Angry Full clip" src="audio/gemini-79-angry-4-full.wav"></audio></label><label>Prompt <span>3.9s</span><audio controls preload="none" aria-label="The radio · Angry Prompt" src="audio/gemini-79-angry-4-prompt.wav"></audio></label><label>Continuation <span>3.4s</span><audio controls preload="none" aria-label="The radio · Angry Continuation" src="audio/gemini-79-angry-4-continuation.wav"></audio></label></div></article>
+<article><h3>The blanket · Happy</h3><blockquote>Take that extra blanket from the closet because it is <strong>so comfortable. And then you can take the couch back.</strong></blockquote><div><label>Full clip <span>7.4s</span><audio controls preload="none" aria-label="The blanket · Happy Full clip" src="audio/gemini-252-happy-1-full.wav"></audio></label><label>Prompt <span>3.4s</span><audio controls preload="none" aria-label="The blanket · Happy Prompt" src="audio/gemini-252-happy-1-prompt.wav"></audio></label><label>Continuation <span>4.0s</span><audio controls preload="none" aria-label="The blanket · Happy Continuation" src="audio/gemini-252-happy-1-continuation.wav"></audio></label></div></article>
+<article><h3>The kitchen · Sad</h3><blockquote>I noticed that the bread in the kitchen <strong>was missing and I was hungry.</strong></blockquote><div><label>Full clip <span>4.7s</span><audio controls preload="none" aria-label="The kitchen · Sad Full clip" src="audio/gemini-01-sad-0-full.wav"></audio></label><label>Prompt <span>2.9s</span><audio controls preload="none" aria-label="The kitchen · Sad Prompt" src="audio/gemini-01-sad-0-prompt.wav"></audio></label><label>Continuation <span>1.8s</span><audio controls preload="none" aria-label="The kitchen · Sad Continuation" src="audio/gemini-01-sad-0-continuation.wav"></audio></label></div></article>
+<article><h3>The key · Angry</h3><blockquote>Please leave the metal key on the small desk near <strong>the camera case. If you don’t, you will lose your opportunity to talk to me.</strong></blockquote><div><label>Full clip <span>8.7s</span><audio controls preload="none" aria-label="The key · Angry Full clip" src="audio/gemini-355-angry-0-full.wav"></audio></label><label>Prompt <span>4.0s</span><audio controls preload="none" aria-label="The key · Angry Prompt" src="audio/gemini-355-angry-0-prompt.wav"></audio></label><label>Continuation <span>4.7s</span><audio controls preload="none" aria-label="The key · Angry Continuation" src="audio/gemini-355-angry-0-continuation.wav"></audio></label></div></article>
+</section>
+<section id="emilia"><small>02 / Emilia</small><h2>Everyday speech</h2><p>Listen for how the speaker’s rhythm and topic carry through the end of the prompt.</p>
+<article><h3>In the kitchen</h3><blockquote>I’ve got all my elements done. My lamb’s cooked. I’ve got my parsnip <strong>purée, I’ve got my lamb sauce, and I’ve got the potatoes done as well. So it’s a nice simple dish. I’m just gonna cook it.</strong></blockquote><div><label>Full clip <span>11.0s</span><audio controls preload="none" aria-label="In the kitchen Full clip" src="audio/emilia-002176-0003-full.wav"></audio></label><label>Prompt <span>3.2s</span><audio controls preload="none" aria-label="In the kitchen Prompt" src="audio/emilia-002176-0003-prompt.wav"></audio></label><label>Continuation <span>7.8s</span><audio controls preload="none" aria-label="In the kitchen Continuation" src="audio/emilia-002176-0003-continuation.wav"></audio></label></div></article>
+<article><h3>Party invitations</h3><blockquote>Let’s have a telephone conversation. Your friend Ito <strong>is in charge of planning a party. He wants to send out invitations, but he doesn’t know how many.</strong></blockquote><div><label>Full clip <span>8.5s</span><audio controls preload="none" aria-label="Party invitations Full clip" src="audio/emilia-004372-0002-full.wav"></audio></label><label>Prompt <span>3.0s</span><audio controls preload="none" aria-label="Party invitations Prompt" src="audio/emilia-004372-0002-prompt.wav"></audio></label><label>Continuation <span>5.4s</span><audio controls preload="none" aria-label="Party invitations Continuation" src="audio/emilia-004372-0002-continuation.wav"></audio></label></div></article>
+<article><h3>Growing up</h3><blockquote>Then we say that child is a toddler, <strong>right? Because children grow and grow and grow. Next we have a kid.</strong></blockquote><div><label>Full clip <span>11.0s</span><audio controls preload="none" aria-label="Growing up Full clip" src="audio/emilia-003657-0002-full.wav"></audio></label><label>Prompt <span>3.0s</span><audio controls preload="none" aria-label="Growing up Prompt" src="audio/emilia-003657-0002-prompt.wav"></audio></label><label>Continuation <span>8.1s</span><audio controls preload="none" aria-label="Growing up Continuation" src="audio/emilia-003657-0002-continuation.wav"></audio></label></div></article>
+</section>
+<section id="known"><small>03 / Known-1000</small><h2>Factual completions</h2><p>Each spoken prompt ends just before the answer. All three first samples passed the spoken-answer check.</p>
+<article><h3>Software</h3><blockquote>Windows Media Player is developed by <strong>Microsoft.</strong></blockquote><div><label>Full clip <span>3.5s</span><audio controls preload="none" aria-label="Software Full clip" src="audio/known-025-0-full.wav"></audio></label><label>Prompt <span>2.5s</span><audio controls preload="none" aria-label="Software Prompt" src="audio/known-025-0-prompt.wav"></audio></label><label>Continuation <span>1.0s</span><audio controls preload="none" aria-label="Software Continuation" src="audio/known-025-0-continuation.wav"></audio></label></div></article>
+<article><h3>Language</h3><blockquote>In Guyana, the language spoken is <strong>English.</strong></blockquote><div><label>Full clip <span>3.6s</span><audio controls preload="none" aria-label="Language Full clip" src="audio/known-751-0-full.wav"></audio></label><label>Prompt <span>2.5s</span><audio controls preload="none" aria-label="Language Prompt" src="audio/known-751-0-prompt.wav"></audio></label><label>Continuation <span>1.1s</span><audio controls preload="none" aria-label="Language Continuation" src="audio/known-751-0-continuation.wav"></audio></label></div></article>
+<article><h3>Geography</h3><blockquote>Melilla belongs to the continent of <strong>Africa.</strong></blockquote><div><label>Full clip <span>3.1s</span><audio controls preload="none" aria-label="Geography Full clip" src="audio/known-858-0-full.wav"></audio></label><label>Prompt <span>2.2s</span><audio controls preload="none" aria-label="Geography Prompt" src="audio/known-858-0-prompt.wav"></audio></label><label>Continuation <span>1.0s</span><audio controls preload="none" aria-label="Geography Continuation" src="audio/known-858-0-continuation.wav"></audio></label></div></article>
+</section>
+</main>
+<footer id="notes">
+<h2>Model notes</h2>
+<p>All 13 examples come from TGSLM-Large at step 785,052. During learning-rate annealing, the distillation weight fell from 0.5 to zero over the first 10,000 updates.</p>
+<p>These handpicked examples illustrate individual outcomes. Each full clip contains the reconstructed prompt and continuation decoded together. The separate players split that recording at the model’s frame boundary. Captions use prompt and model text with light punctuation and may differ from the speech. Emotion labels are classifier matches and have not been verified by human listeners.</p>
+<a href="samples.json">Sample IDs and scores</a> · <a href="#">Back to top</a>
+</footer>
+<script>
+document.addEventListener('play',event=>{
+  for(const player of document.querySelectorAll('audio')){
+    if(player!==event.target) player.pause()
+  }
+},true)
+</script>
+</html>
