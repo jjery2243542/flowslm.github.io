@@ -191,6 +191,138 @@
       "native_score": 0.9976237363406145
     },
     {
+      "id": "gemini-344-happy-4",
+      "title": "The park",
+      "prompt": "Thinking back to that quiet afternoon in the park",
+      "continuation": "before filming started I had this feeling of something special all around me and in my mind",
+      "boundary_samples": 72960,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-344-happy-4-full.wav",
+        "prompt": "audio/gemini-344-happy-4-prompt.wav",
+        "continuation": "audio/gemini-344-happy-4-continuation.wav"
+      },
+      "seconds": {
+        "full": 9.44,
+        "prompt": 3.04,
+        "continuation": 6.4
+      },
+      "source_sha256": "562ee09cc94efe97e4ed68ab87b48b9794067afb28adbb77898dac9d5ec8b522",
+      "emotion": "happy",
+      "native_score": 0.8966190229043172,
+      "highlight": "I had this feeling of something special all around me"
+    },
+    {
+      "id": "gemini-326-sad-2",
+      "title": "The first apartment",
+      "prompt": "Looking back at our first apartment near the train station",
+      "continuation": "I think uhm that's when my father died That's when my family and I were eventually separated",
+      "boundary_samples": 92160,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-326-sad-2-full.wav",
+        "prompt": "audio/gemini-326-sad-2-prompt.wav",
+        "continuation": "audio/gemini-326-sad-2-continuation.wav"
+      },
+      "seconds": {
+        "full": 13.76,
+        "prompt": 3.84,
+        "continuation": 9.92
+      },
+      "source_sha256": "c0b00d18ec1a2790cdc0b70e9852a8c64d98eab9145a2241ce6c6fcec55a0af9",
+      "emotion": "sad",
+      "native_score": 0.999999218864261,
+      "highlight": "That\u2019s when my father died."
+    },
+    {
+      "id": "gemini-355-angry-0",
+      "title": "The key",
+      "prompt": "Please leave the metal key on the small desk near",
+      "continuation": "the camera case If you don't you will lose your opportunity to talk to me",
+      "boundary_samples": 96000,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-355-angry-0-full.wav",
+        "prompt": "audio/gemini-355-angry-0-prompt.wav",
+        "continuation": "audio/gemini-355-angry-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 8.72,
+        "prompt": 4.0,
+        "continuation": 4.72
+      },
+      "source_sha256": "f9726b87ddd30baca6517b1aa0cf5f03626ffe636369969909adeb962b42c3b0",
+      "emotion": "angry",
+      "native_score": 0.9999650390151211,
+      "highlight": "If you don\u2019t, you will lose your opportunity to talk to me."
+    },
+    {
+      "id": "gemini-252-happy-4",
+      "title": "The comforter",
+      "prompt": "Take that extra blanket from the closet because it is",
+      "continuation": "so warm in here Yeaah The warm blanket was my comforter",
+      "boundary_samples": 82560,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-252-happy-4-full.wav",
+        "prompt": "audio/gemini-252-happy-4-prompt.wav",
+        "continuation": "audio/gemini-252-happy-4-continuation.wav"
+      },
+      "seconds": {
+        "full": 12.32,
+        "prompt": 3.44,
+        "continuation": 8.88
+      },
+      "source_sha256": "b17073935374ab62dc20bc65a321cbbcf1bf432a7deb38349ea558e898b70318",
+      "emotion": "happy",
+      "native_score": 0.851904025995002,
+      "highlight": "So warm in here. Yeah!"
+    },
+    {
+      "id": "gemini-245-sad-1",
+      "title": "The spare room",
+      "prompt": "standing by the doorway of the spare room",
+      "continuation": "that never had a closed door The light comes on and I make the difficult decision to leave my mother behind",
+      "boundary_samples": 80640,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-245-sad-1-full.wav",
+        "prompt": "audio/gemini-245-sad-1-prompt.wav",
+        "continuation": "audio/gemini-245-sad-1-continuation.wav"
+      },
+      "seconds": {
+        "full": 14.48,
+        "prompt": 3.36,
+        "continuation": 11.12
+      },
+      "source_sha256": "481b7d27b6c1f0ef7a623b6b816404d29ca0c722ee0828f68b619451cd656255",
+      "emotion": "sad",
+      "native_score": 0.99999992,
+      "highlight": "I make the difficult decision to leave my mother behind."
+    },
+    {
+      "id": "gemini-452-angry-2",
+      "title": "The tea",
+      "prompt": "two cups of hot tea are sitting on",
+      "continuation": "on my breakfast table Where do you think they are",
+      "boundary_samples": 74880,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-452-angry-2-full.wav",
+        "prompt": "audio/gemini-452-angry-2-prompt.wav",
+        "continuation": "audio/gemini-452-angry-2-continuation.wav"
+      },
+      "seconds": {
+        "full": 7.12,
+        "prompt": 3.12,
+        "continuation": 4.0
+      },
+      "source_sha256": "aaa39bb06f0b3f7a30724ea566a8d04630dbd503af3fe9f604142a828cdb8b81",
+      "emotion": "angry",
+      "native_score": 0.7152719290388225,
+      "highlight": "Where do you think they are?"
+    },
+    {
       "id": "emilia-002176-0003",
       "title": "In the kitchen",
       "prompt": "I\u2019ve got all my elements done. My lamb\u2019s cooked. I\u2019ve got my parsnip",
@@ -248,6 +380,120 @@
       "source_sha256": "da8a50c08fc041e7c85f54f4f0700d0879d02f110fae0d0052f55bcd34141313"
     },
     {
+      "id": "emilia-005458-0003",
+      "title": "Volcanoes",
+      "prompt": "Not only about volcanoes, but about everything,",
+      "continuation": "right? About mountains, about forests, about lakes, about rivers, about streams, about oceans, about people.",
+      "boundary_samples": 71040,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/emilia-005458-0003-full.wav",
+        "prompt": "audio/emilia-005458-0003-prompt.wav",
+        "continuation": "audio/emilia-005458-0003-continuation.wav"
+      },
+      "seconds": {
+        "full": 10.48,
+        "prompt": 2.96,
+        "continuation": 7.52
+      },
+      "source_sha256": "401416667f8f0b1df5e176921283720a6fc2be04244d381dc1797db00011776a"
+    },
+    {
+      "id": "emilia-000548-0001",
+      "title": "Social platforms",
+      "prompt": "Regardless of what people say, we all use these platforms",
+      "continuation": "in different ways for different reasons, and that we have to be aware of that.",
+      "boundary_samples": 65280,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/emilia-000548-0001-full.wav",
+        "prompt": "audio/emilia-000548-0001-prompt.wav",
+        "continuation": "audio/emilia-000548-0001-continuation.wav"
+      },
+      "seconds": {
+        "full": 6.72,
+        "prompt": 2.72,
+        "continuation": 4.0
+      },
+      "source_sha256": "2c9a6afc5dc633018b05731f9c6ae54a56e15cdcd4372667c52d07ea178a9347"
+    },
+    {
+      "id": "emilia-004820-0001",
+      "title": "Back to class",
+      "prompt": "Okay, welcome back everybody. Let\u2019s go over",
+      "continuation": "We\u2019re going to review the lessons of this chapter and previous one, right? Let\u2019s go over them.",
+      "boundary_samples": 71040,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/emilia-004820-0001-full.wav",
+        "prompt": "audio/emilia-004820-0001-prompt.wav",
+        "continuation": "audio/emilia-004820-0001-continuation.wav"
+      },
+      "seconds": {
+        "full": 8.96,
+        "prompt": 2.96,
+        "continuation": 6.0
+      },
+      "source_sha256": "a6b3c881812b7f8baa1aa38e51b045bf36188fb047b54bad0a429af4e4040718"
+    },
+    {
+      "id": "emilia-003525-0000",
+      "title": "The garage",
+      "prompt": "To take it to the garage where it can be",
+      "continuation": "prepared for the next day or the next week. Okay?",
+      "boundary_samples": 65280,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/emilia-003525-0000-full.wav",
+        "prompt": "audio/emilia-003525-0000-prompt.wav",
+        "continuation": "audio/emilia-003525-0000-continuation.wav"
+      },
+      "seconds": {
+        "full": 6.64,
+        "prompt": 2.72,
+        "continuation": 3.92
+      },
+      "source_sha256": "578d77d7a069a2fabde9e744dd3379ba38eb7c1a61a38b4643a765b33b9aae54"
+    },
+    {
+      "id": "emilia-005282-0004",
+      "title": "Global happiness",
+      "prompt": "When evaluating global happiness, it is wrong to",
+      "continuation": "compare the different parts of the world as one massive system.",
+      "boundary_samples": 72960,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/emilia-005282-0004-full.wav",
+        "prompt": "audio/emilia-005282-0004-prompt.wav",
+        "continuation": "audio/emilia-005282-0004-continuation.wav"
+      },
+      "seconds": {
+        "full": 6.48,
+        "prompt": 3.04,
+        "continuation": 3.44
+      },
+      "source_sha256": "ee03e8256db387c9203c301ce3cfd636ff5d107fb019c0e5c4bbae11743d2c94"
+    },
+    {
+      "id": "emilia-005515-0004",
+      "title": "Left and right",
+      "prompt": "Actually, it\u2019s not here. So we have to just write it manually.",
+      "continuation": "But for now, the idea is that we just need to compare left and right for this new case.",
+      "boundary_samples": 61440,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/emilia-005515-0004-full.wav",
+        "prompt": "audio/emilia-005515-0004-prompt.wav",
+        "continuation": "audio/emilia-005515-0004-continuation.wav"
+      },
+      "seconds": {
+        "full": 9.28,
+        "prompt": 2.56,
+        "continuation": 6.72
+      },
+      "source_sha256": "a3a40bfa03bbc38ef826d9ac45a2cb16ff443103f0e2083aa935230890de5c9e"
+    },
+    {
       "id": "known-025-0",
       "title": "Software",
       "prompt": "Windows Media Player is developed by",
@@ -303,6 +549,120 @@
         "continuation": 0.96
       },
       "source_sha256": "d7c22d5012aaba607aac912b1e9dafb68115446bb895c584b32b4c4594ca48be"
+    },
+    {
+      "id": "known-613-0",
+      "title": "Sports",
+      "prompt": "LeBron James professionally plays the sport of",
+      "continuation": "basketball.",
+      "boundary_samples": 67200,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/known-613-0-full.wav",
+        "prompt": "audio/known-613-0-prompt.wav",
+        "continuation": "audio/known-613-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 3.6,
+        "prompt": 2.8,
+        "continuation": 0.8
+      },
+      "source_sha256": "44930d0a24a0027a2a56bb23374b171a59288a1fdf4d189a1a677cf9db88fc82"
+    },
+    {
+      "id": "known-433-0",
+      "title": "British Museum",
+      "prompt": "The location of British Museum is in the heart of",
+      "continuation": "London.",
+      "boundary_samples": 69120,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/known-433-0-full.wav",
+        "prompt": "audio/known-433-0-prompt.wav",
+        "continuation": "audio/known-433-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 3.52,
+        "prompt": 2.88,
+        "continuation": 0.64
+      },
+      "source_sha256": "3666b32dd2a657561299eb85ed10e11b633591dda041e9c7f1c436ec217e46e2"
+    },
+    {
+      "id": "known-707-0",
+      "title": "Polymath project",
+      "prompt": "Polymath project works in the area of",
+      "continuation": "mathematics.",
+      "boundary_samples": 72960,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/known-707-0-full.wav",
+        "prompt": "audio/known-707-0-prompt.wav",
+        "continuation": "audio/known-707-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 4.4,
+        "prompt": 3.04,
+        "continuation": 1.36
+      },
+      "source_sha256": "7b54e34759699a235a014877495cab3f9eceb264fa60b61a71be9cf694218c6f"
+    },
+    {
+      "id": "known-294-0",
+      "title": "Historic capital",
+      "prompt": "Austrian Empire's capital city is",
+      "continuation": "Vienna.",
+      "boundary_samples": 57600,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/known-294-0-full.wav",
+        "prompt": "audio/known-294-0-prompt.wav",
+        "continuation": "audio/known-294-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 3.36,
+        "prompt": 2.4,
+        "continuation": 0.96
+      },
+      "source_sha256": "706b2125c69a24a4d77689ccc2032599c93997a8dfdd3f9c957bb639d1ccc262"
+    },
+    {
+      "id": "known-085-0",
+      "title": "Urdoviza Glacier",
+      "prompt": "Urdoviza Glacier belongs to the continent of",
+      "continuation": "Antarctica.",
+      "boundary_samples": 61440,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/known-085-0-full.wav",
+        "prompt": "audio/known-085-0-prompt.wav",
+        "continuation": "audio/known-085-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 3.44,
+        "prompt": 2.56,
+        "continuation": 0.88
+      },
+      "source_sha256": "223be642609e4df2ba6cccedcde17de703341a9677f481f59a962ba3619b1e29"
+    },
+    {
+      "id": "known-309-0",
+      "title": "Marugame",
+      "prompt": "Marugame is located in the country of",
+      "continuation": "Japan.",
+      "boundary_samples": 61440,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/known-309-0-full.wav",
+        "prompt": "audio/known-309-0-prompt.wav",
+        "continuation": "audio/known-309-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 3.28,
+        "prompt": 2.56,
+        "continuation": 0.72
+      },
+      "source_sha256": "ddd4c4961502bd12cd515ab4426d1d85a83d96891732f76d9012cc0b69ecde00"
     }
   ]
 }
