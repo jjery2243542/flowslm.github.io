@@ -2,69 +2,10 @@
   "run": "qwen3_1p7b_distill_decay785052_eval_20261115",
   "clips": [
     {
-      "id": "gemini-344-happy-4",
-      "prompt": "Thinking back to that quiet afternoon in the park",
-      "continuation": "before filming started, I had this feeling of something special all around me and in my mind.",
-      "boundary_samples": 72960,
-      "sample_rate": 24000,
-      "files": {
-        "full": "audio/gemini-344-happy-4-full.wav",
-        "prompt": "audio/gemini-344-happy-4-prompt.wav",
-        "continuation": "audio/gemini-344-happy-4-continuation.wav"
-      },
-      "source_sha256": "562ee09cc94efe97e4ed68ab87b48b9794067afb28adbb77898dac9d5ec8b522",
-      "emotion": "happy",
-      "native_score": 0.8966190229043172
-    },
-    {
-      "id": "gemini-344-sad-4",
-      "prompt": "Thinking back to that quiet afternoon in the park",
-      "continuation": "when the sun was still and the wind had died down.",
-      "boundary_samples": 128640,
-      "sample_rate": 24000,
-      "files": {
-        "full": "audio/gemini-344-sad-4-full.wav",
-        "prompt": "audio/gemini-344-sad-4-prompt.wav",
-        "continuation": "audio/gemini-344-sad-4-continuation.wav"
-      },
-      "source_sha256": "1b4d77c895638789fca9dcea68fe362afc1a92b12926101107fdacb7ef295d65",
-      "emotion": "sad",
-      "native_score": 0.6512966143610277
-    },
-    {
-      "id": "gemini-79-sad-1",
-      "prompt": "I tried to adjust the volume on the small radio",
-      "continuation": "so that it would still sound decent. But I couldn\u2019t do it.",
-      "boundary_samples": 109440,
-      "sample_rate": 24000,
-      "files": {
-        "full": "audio/gemini-79-sad-1-full.wav",
-        "prompt": "audio/gemini-79-sad-1-prompt.wav",
-        "continuation": "audio/gemini-79-sad-1-continuation.wav"
-      },
-      "source_sha256": "eec6187f2938232150cbff65fe45b67b4da2cd5b5bdd89c7fcc10e3244647695",
-      "emotion": "sad",
-      "native_score": 0.6563693401038291
-    },
-    {
-      "id": "gemini-79-angry-4",
-      "prompt": "I tried to adjust the volume on the small radio",
-      "continuation": "and the YouTube app would not turn off.",
-      "boundary_samples": 94080,
-      "sample_rate": 24000,
-      "files": {
-        "full": "audio/gemini-79-angry-4-full.wav",
-        "prompt": "audio/gemini-79-angry-4-prompt.wav",
-        "continuation": "audio/gemini-79-angry-4-continuation.wav"
-      },
-      "source_sha256": "f901998efabb4319d81cd3e9fd62347e47240ccbebb42112e319e6ae4966b08e",
-      "emotion": "angry",
-      "native_score": 0.9999825840004992
-    },
-    {
       "id": "gemini-252-happy-1",
+      "title": "The blanket",
       "prompt": "Take that extra blanket from the closet because it is",
-      "continuation": "so comfortable. And then you can take the couch back.",
+      "continuation": "so comfortable And then you can take the couch back",
       "boundary_samples": 82560,
       "sample_rate": 24000,
       "files": {
@@ -72,42 +13,186 @@
         "prompt": "audio/gemini-252-happy-1-prompt.wav",
         "continuation": "audio/gemini-252-happy-1-continuation.wav"
       },
+      "seconds": {
+        "full": 7.44,
+        "prompt": 3.44,
+        "continuation": 4.0
+      },
       "source_sha256": "56c653370ce05119c57797945c47d21af1b55ea7c6b7b7371a968d3b835861e9",
       "emotion": "happy",
       "native_score": 0.999911441990572
     },
     {
-      "id": "gemini-01-sad-0",
-      "prompt": "I noticed that the bread in the kitchen",
-      "continuation": "was missing and I was hungry.",
-      "boundary_samples": 69120,
+      "id": "gemini-252-sad-1",
+      "title": "The blanket",
+      "prompt": "Take that extra blanket from the closet because it is",
+      "continuation": "a beautiful blanket And fall into my arms Oh the sense of weightlessness The sense of lightness",
+      "boundary_samples": 117120,
       "sample_rate": 24000,
       "files": {
-        "full": "audio/gemini-01-sad-0-full.wav",
-        "prompt": "audio/gemini-01-sad-0-prompt.wav",
-        "continuation": "audio/gemini-01-sad-0-continuation.wav"
+        "full": "audio/gemini-252-sad-1-full.wav",
+        "prompt": "audio/gemini-252-sad-1-prompt.wav",
+        "continuation": "audio/gemini-252-sad-1-continuation.wav"
       },
-      "source_sha256": "33dd6e4cf9502d93173d63ffd607e01a306e7c51808f265e4303e85f36c69be5",
+      "seconds": {
+        "full": 16.32,
+        "prompt": 4.88,
+        "continuation": 11.44
+      },
+      "source_sha256": "8cdd3fe2c7161b8ee886b9577382e2d2c8e1c4e2bcc529ad21127e9dcdb0b51f",
       "emotion": "sad",
-      "native_score": 0.9999376319523031
+      "native_score": 0.9913330698767429
     },
     {
-      "id": "gemini-355-angry-0",
-      "prompt": "Please leave the metal key on the small desk near",
-      "continuation": "the camera case. If you don\u2019t, you will lose your opportunity to talk to me.",
-      "boundary_samples": 96000,
+      "id": "gemini-252-angry-1",
+      "title": "The blanket",
+      "prompt": "Take that extra blanket from the closet because it is",
+      "continuation": "right there for you to use And then keep your heart open to the light of God",
+      "boundary_samples": 92160,
       "sample_rate": 24000,
       "files": {
-        "full": "audio/gemini-355-angry-0-full.wav",
-        "prompt": "audio/gemini-355-angry-0-prompt.wav",
-        "continuation": "audio/gemini-355-angry-0-continuation.wav"
+        "full": "audio/gemini-252-angry-1-full.wav",
+        "prompt": "audio/gemini-252-angry-1-prompt.wav",
+        "continuation": "audio/gemini-252-angry-1-continuation.wav"
       },
-      "source_sha256": "f9726b87ddd30baca6517b1aa0cf5f03626ffe636369969909adeb962b42c3b0",
+      "seconds": {
+        "full": 10.16,
+        "prompt": 3.84,
+        "continuation": 6.32
+      },
+      "source_sha256": "47531ce347b80c7e8f93f21e675f11c75cfeaffabf3d54def40d1f4c1d7bbfd1",
       "emotion": "angry",
-      "native_score": 0.9999650390151211
+      "native_score": 0.8506025478790711
+    },
+    {
+      "id": "gemini-387-happy-1",
+      "title": "The dining room",
+      "prompt": "Bringing those boxes into the dining room made us",
+      "continuation": "feel so good that we would spend a lot of time sitting and doing nothing",
+      "boundary_samples": 72960,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-387-happy-1-full.wav",
+        "prompt": "audio/gemini-387-happy-1-prompt.wav",
+        "continuation": "audio/gemini-387-happy-1-continuation.wav"
+      },
+      "seconds": {
+        "full": 7.28,
+        "prompt": 3.04,
+        "continuation": 4.24
+      },
+      "source_sha256": "e72cc82e88c5d9d7fe0062cad59f28822730da1edb3346851f67276e23763c27",
+      "emotion": "happy",
+      "native_score": 0.9999995372470232
+    },
+    {
+      "id": "gemini-387-sad-0",
+      "title": "The dining room",
+      "prompt": "Bringing those boxes into the dining room made us",
+      "continuation": "us want to go away",
+      "boundary_samples": 101760,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-387-sad-0-full.wav",
+        "prompt": "audio/gemini-387-sad-0-prompt.wav",
+        "continuation": "audio/gemini-387-sad-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 5.36,
+        "prompt": 4.24,
+        "continuation": 1.12
+      },
+      "source_sha256": "03535766b75ec0c6229f6bc7e0ce090708fb8018fc1ac36ad58447e8fd871c8a",
+      "emotion": "sad",
+      "native_score": 0.9686671702487035
+    },
+    {
+      "id": "gemini-387-angry-0",
+      "title": "The dining room",
+      "prompt": "Bringing those boxes into the dining room made us",
+      "continuation": "really happy And now that is not the case",
+      "boundary_samples": 80640,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-387-angry-0-full.wav",
+        "prompt": "audio/gemini-387-angry-0-prompt.wav",
+        "continuation": "audio/gemini-387-angry-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 7.04,
+        "prompt": 3.36,
+        "continuation": 3.68
+      },
+      "source_sha256": "40442064e58631c2568b2b497394ff0709214c6677a5a252c36b6dd6f0239a2e",
+      "emotion": "angry",
+      "native_score": 0.9999991950914555
+    },
+    {
+      "id": "gemini-111-happy-3",
+      "title": "The blueprint",
+      "prompt": "Our team reviewed the blueprint that you",
+      "continuation": "you can see on your screen",
+      "boundary_samples": 61440,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-111-happy-3-full.wav",
+        "prompt": "audio/gemini-111-happy-3-prompt.wav",
+        "continuation": "audio/gemini-111-happy-3-continuation.wav"
+      },
+      "seconds": {
+        "full": 4.16,
+        "prompt": 2.56,
+        "continuation": 1.6
+      },
+      "source_sha256": "90606bf7e8ad27ceeba92c6545429d55e3ccaf45f1bad226349798af73114c34",
+      "emotion": "happy",
+      "native_score": 0.760374248300353
+    },
+    {
+      "id": "gemini-111-sad-0",
+      "title": "The blueprint",
+      "prompt": "Our team reviewed the blueprint that you",
+      "continuation": "had drawn and it was all done So this is the big job",
+      "boundary_samples": 97920,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-111-sad-0-full.wav",
+        "prompt": "audio/gemini-111-sad-0-prompt.wav",
+        "continuation": "audio/gemini-111-sad-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 10.88,
+        "prompt": 4.08,
+        "continuation": 6.8
+      },
+      "source_sha256": "a5427e2d98122f4c23c5c58f4920a4c2950b1747d9cd224cfe8933daaa1002df",
+      "emotion": "sad",
+      "native_score": 0.8489482384981124
+    },
+    {
+      "id": "gemini-111-angry-0",
+      "title": "The blueprint",
+      "prompt": "Our team reviewed the blueprint that you",
+      "continuation": "you had for two years",
+      "boundary_samples": 71040,
+      "sample_rate": 24000,
+      "files": {
+        "full": "audio/gemini-111-angry-0-full.wav",
+        "prompt": "audio/gemini-111-angry-0-prompt.wav",
+        "continuation": "audio/gemini-111-angry-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 5.28,
+        "prompt": 2.96,
+        "continuation": 2.32
+      },
+      "source_sha256": "d757c1e20ae597ccb356d9ca20ad93c0393477fffce0ad734fb2b33745a78c8b",
+      "emotion": "angry",
+      "native_score": 0.9976237363406145
     },
     {
       "id": "emilia-002176-0003",
+      "title": "In the kitchen",
       "prompt": "I\u2019ve got all my elements done. My lamb\u2019s cooked. I\u2019ve got my parsnip",
       "continuation": "pur\u00e9e, I\u2019ve got my lamb sauce, and I\u2019ve got the potatoes done as well. So it\u2019s a nice simple dish. I\u2019m just gonna cook it.",
       "boundary_samples": 76800,
@@ -117,10 +202,16 @@
         "prompt": "audio/emilia-002176-0003-prompt.wav",
         "continuation": "audio/emilia-002176-0003-continuation.wav"
       },
+      "seconds": {
+        "full": 11.04,
+        "prompt": 3.2,
+        "continuation": 7.84
+      },
       "source_sha256": "defc5a4f340e31b7155be6df73bc6076913f6a2188a6f9feb78a31f0c6f4e190"
     },
     {
       "id": "emilia-004372-0002",
+      "title": "Party invitations",
       "prompt": "Let\u2019s have a telephone conversation. Your friend Ito",
       "continuation": "is in charge of planning a party. He wants to send out invitations, but he doesn\u2019t know how many.",
       "boundary_samples": 72960,
@@ -130,10 +221,16 @@
         "prompt": "audio/emilia-004372-0002-prompt.wav",
         "continuation": "audio/emilia-004372-0002-continuation.wav"
       },
+      "seconds": {
+        "full": 8.48,
+        "prompt": 3.04,
+        "continuation": 5.44
+      },
       "source_sha256": "af1b684a2ef578495713bf55d537fc4a206a35bfd992c55d42dd547d9c932151"
     },
     {
       "id": "emilia-003657-0002",
+      "title": "Growing up",
       "prompt": "Then we say that child is a toddler,",
       "continuation": "right? Because children grow and grow and grow. Next we have a kid.",
       "boundary_samples": 71040,
@@ -143,10 +240,16 @@
         "prompt": "audio/emilia-003657-0002-prompt.wav",
         "continuation": "audio/emilia-003657-0002-continuation.wav"
       },
+      "seconds": {
+        "full": 11.04,
+        "prompt": 2.96,
+        "continuation": 8.08
+      },
       "source_sha256": "da8a50c08fc041e7c85f54f4f0700d0879d02f110fae0d0052f55bcd34141313"
     },
     {
       "id": "known-025-0",
+      "title": "Software",
       "prompt": "Windows Media Player is developed by",
       "continuation": "Microsoft.",
       "boundary_samples": 59520,
@@ -156,10 +259,16 @@
         "prompt": "audio/known-025-0-prompt.wav",
         "continuation": "audio/known-025-0-continuation.wav"
       },
+      "seconds": {
+        "full": 3.52,
+        "prompt": 2.48,
+        "continuation": 1.04
+      },
       "source_sha256": "5d2e3e6a10931d139b0894deeed85c7bfe429c2a263c2aecbbb9b47a47cc08cd"
     },
     {
       "id": "known-751-0",
+      "title": "Language",
       "prompt": "In Guyana, the language spoken is",
       "continuation": "English.",
       "boundary_samples": 59520,
@@ -169,10 +278,16 @@
         "prompt": "audio/known-751-0-prompt.wav",
         "continuation": "audio/known-751-0-continuation.wav"
       },
+      "seconds": {
+        "full": 3.6,
+        "prompt": 2.48,
+        "continuation": 1.12
+      },
       "source_sha256": "8ceca69bdaa0f86ec64e752d45f781aa90d29ba0df493dd7c6be0f53552eae9b"
     },
     {
       "id": "known-858-0",
+      "title": "Geography",
       "prompt": "Melilla belongs to the continent of",
       "continuation": "Africa.",
       "boundary_samples": 51840,
@@ -181,6 +296,11 @@
         "full": "audio/known-858-0-full.wav",
         "prompt": "audio/known-858-0-prompt.wav",
         "continuation": "audio/known-858-0-continuation.wav"
+      },
+      "seconds": {
+        "full": 3.12,
+        "prompt": 2.16,
+        "continuation": 0.96
       },
       "source_sha256": "d7c22d5012aaba607aac912b1e9dafb68115446bb895c584b32b4c4594ca48be"
     }
